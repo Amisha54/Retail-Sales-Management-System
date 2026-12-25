@@ -1,4 +1,4 @@
-# Retail Sales Management and Analytics System
+# Retail Sales Management System
 
 A Python-based Retail Sales Management and Analytics System developed using Streamlit and MySQL. The application helps manage retail products, sales records, inventory, and analyze business performance through an interactive dashboard.
 
@@ -51,7 +51,7 @@ git clone https://github.com/YOUR-USERNAME/Retail-Sales-Management-and-Analytics
 2. Open the project folder:
 
 ```bash
-cd Retail-Sales-Management-and-Analytics-System
+cd Retail-Sales-Management-System
 ```
 
 3. Install dependencies:
